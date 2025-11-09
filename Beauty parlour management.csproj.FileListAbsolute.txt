@@ -1,0 +1,40 @@
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\ResolveAssemblyReference.cache
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Form1.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Home.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.login.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Product.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Properties.Resources.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Purchase.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.ResetPassword.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Services.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty parlour management.csproj.GenerateResource.Cache
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\bin\Debug\Beauty parlour management.exe
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\bin\Debug\Beauty parlour management.pdb
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty parlour management.exe
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty parlour management.pdb
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Customer.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.AppointmentBooking.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.psales.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.ssales.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.ViewBills.resources
+D:\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.SViewBill.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty parlour management.exe
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty parlour management.pdb
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\bin\Debug\Beauty parlour management.exe
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\bin\Debug\Beauty parlour management.pdb
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\ResolveAssemblyReference.cache
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.AppointmentBooking.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Customer.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Form1.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Home.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.login.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Product.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Properties.Resources.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.psales.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Purchase.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.ResetPassword.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.Services.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.ssales.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.SViewBill.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty_parlour_management.ViewBills.resources
+D:\My Projects\Beauty Parlour Management Project\Beauty parlour management\Beauty parlour management\obj\Debug\Beauty parlour management.csproj.GenerateResource.Cache

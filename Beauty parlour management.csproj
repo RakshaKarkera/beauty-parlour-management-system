@@ -1,0 +1,347 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{1098E27B-982D-4ABE-BC9A-1AB36F39D14D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Beauty_parlour_management</RootNamespace>
+    <AssemblyName>Beauty parlour management</AssemblyName>
+    <StartupObject>
+    </StartupObject>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AppointmentBooking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AppointmentBooking.Designer.cs">
+      <DependentUpon>AppointmentBooking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Customer.Designer.cs">
+      <DependentUpon>Customer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Home.Designer.cs">
+      <DependentUpon>Home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="login.Designer.cs">
+      <DependentUpon>login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Product.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Product.Designer.cs">
+      <DependentUpon>Product.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="AppointmentBooking.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AppointmentBooking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Customer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Home.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="login.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Product.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Product.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="psales.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>psales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Purchase.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Purchase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ResetPassword.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ResetPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Services.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Services.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ssales.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ssales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SViewBill.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>SViewBill.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewBills.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ViewBills.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="psales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="psales.Designer.cs">
+      <DependentUpon>psales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Purchase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Purchase.Designer.cs">
+      <DependentUpon>Purchase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ResetPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ResetPassword.Designer.cs">
+      <DependentUpon>ResetPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Services.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Services.Designer.cs">
+      <DependentUpon>Services.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ssales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ssales.Designer.cs">
+      <DependentUpon>ssales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SViewBill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SViewBill.Designer.cs">
+      <DependentUpon>SViewBill.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ViewBills.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewBills.Designer.cs">
+      <DependentUpon>ViewBills.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\7c6a620bf3784fc609b138ab38625ce9.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\7c6a620bf3784fc609b138ab38625ce91.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OIP.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1682169357147.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1682171704091.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1683881113909.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\16838811139091.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1683881202726.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1683881382197.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1683881397553.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1683881427489.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1683881444869.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1683882697778.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1683882915816.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1683883208572.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1683883995230.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1683884165045.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1683884227702.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\minimize.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\maximize.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1684142211415.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1684167040121.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\16838829158161.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1684168842872.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\16838829158162.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1687340668080.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\16841670401211.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\16841670401212.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1688393072557.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1688393072466.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1688393072548.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\16883930724661.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1688393072475.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\16883930724662.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\16883930724663.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\16841688428721.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\16838829158163.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1688537336436.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1688537721756.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
